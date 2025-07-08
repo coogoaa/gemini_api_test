@@ -82,11 +82,33 @@ python pdf_processor_enhanced.py --file 文档.pdf --prompt "总结" --output-di
 python pdf_processor_enhanced.py --file 文档.pdf --prompt "总结" --output 自定义输出.txt
 ```
 
-### 批量处理（即将推出）
+### 批量处理功能
 
 ```bash
 # 批量处理 URL 列表文件中的所有 PDF
-python batch_processor.py --url-file inputs/urls/产品A.txt --prompt-file inputs/prompts/summary_prompt.txt
+python batch_processor.py --url-file inputs/urls/example_urls.txt --prompt-file inputs/prompts/detailed_analysis.txt --output-dir outputs/batch_results
+
+# 直接提供提示词
+python batch_processor.py --url-file inputs/urls/example_urls.txt --prompt "请分析这份 PDF 并提取关键信息" --output-dir outputs/batch_results
+
+# 指定产品类型（用于组织输出目录）
+python batch_processor.py --url-file inputs/urls/example_urls.txt --prompt-file inputs/prompts/detailed_analysis.txt --product-type "产品A" --output-dir outputs/batch_results
+
+# 生成处理报告
+python batch_processor.py --url-file inputs/urls/example_urls.txt --prompt-file inputs/prompts/detailed_analysis.txt --report-file outputs/reports/batch_report.md
+```
+
+### 多产品类型批量处理
+
+```bash
+# 使用产品配置文件进行多产品类型批量处理
+python multi_product_processor.py --config config/products.yaml --prompt-file inputs/prompts/detailed_analysis.txt --output-dir outputs/multi_product_results
+
+# 指定并行处理线程数
+python multi_product_processor.py --config config/products.yaml --prompt-file inputs/prompts/detailed_analysis.txt --max-workers 2
+
+# 生成总报告
+python multi_product_processor.py --config config/products.yaml --prompt-file inputs/prompts/detailed_analysis.txt --report-file outputs/reports/multi_product_report.md
 ```
 
 ## 项目结构
@@ -145,7 +167,7 @@ processing:
 
 1. 将要处理的 URL 列表保存到 `inputs/urls/` 目录下的文本文件中
 2. 创建提示词文件
-3. 使用批处理脚本（即将推出）
+3. 使用批处理脚本
 
 ## 限制
 

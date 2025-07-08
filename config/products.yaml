@@ -1,0 +1,18 @@
+# 产品配置文件
+# 定义不同产品类型及其对应的URL文件
+
+products:
+  - type: "产品A"
+    url_file: "inputs/urls/example_urls.txt"
+    # 可选：为特定产品指定提示词
+    # prompt: "分析这个产品A的PDF文档"
+    # prompt_file: "inputs/prompts/product_a_prompt.txt"
+  
+  - type: "产品B"
+    url_file: "inputs/urls/example_urls.txt"
+    # 可以为每个产品类型指定不同的提示词
+    # prompt: "分析这个产品B的PDF文档"
+
+  # 可以添加更多产品类型
+  # - type: "产品C"
+  #   url_file: "inputs/urls/product_c_urls.txt"

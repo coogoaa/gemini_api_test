@@ -1,0 +1,7 @@
+# 示例 PDF URL 列表
+# 每行一个 URL，以 # 开头的行将被忽略
+
+# 公开可访问的 PDF 示例
+https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf
+https://www.africau.edu/images/default/sample.pdf
+https://www.tutorialspoint.com/javascript/javascript_tutorial.pdf
