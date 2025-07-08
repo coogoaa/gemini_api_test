@@ -1,0 +1,21 @@
+# PDF处理系统配置文件
+
+# API配置
+api:
+  model: "gemini-2.5-flash"  # 使用的模型名称
+  
+# 请求频率限制
+rate_limit:
+  requests_per_minute: 10    # 每分钟最大请求数
+  max_retries: 3             # 最大重试次数
+  retry_delay: 5             # 重试延迟（秒）
+
+# 默认路径配置
+paths:
+  output_dir: "outputs"      # 默认输出目录
+  log_dir: "logs"            # 日志目录
+
+# 处理配置
+processing:
+  timeout: 60                # API请求超时时间（秒）
+  large_file_threshold: 20   # 大文件阈值（MB）
