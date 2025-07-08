@@ -1,0 +1,23 @@
+# 系统提示词配置
+system_prompt: "inputs/prompts/system/photovoltaic_engineer.txt"
+
+# 产品类型配置
+products:
+  - type: "panel"
+    url_file: "inputs/urls/panel_urls.txt"
+    prompt_file: "inputs/prompts/products/panel.txt"
+    output_dir: "outputs/panel"
+    workers: 2  # 并行处理线程数
+  
+  - type: "battery"
+    url_file: "inputs/urls/battery_urls.txt"
+    prompt_file: "inputs/prompts/products/battery.txt"
+    output_dir: "outputs/battery"
+    workers: 2
+  
+  # 可以添加更多产品类型
+  # - type: "inverter"
+  #   url_file: "inputs/urls/inverter_urls.txt"
+  #   prompt_file: "inputs/prompts/products/inverter.txt"
+  #   output_dir: "outputs/inverter"
+  #   workers: 2

@@ -1,0 +1,53 @@
+- productName:精确提取型号编码（如TSM-415DE09），支持英文数字和特殊字符，不超过256个字符；
+- brandName:识别Logo/页眉品牌信息；
+- productWarranty:转换为数字年数（范围1-30年）；
+- usp:Unique Selling Point，通常指Datasheet第一页中被品牌以图示或特殊样式强调的卖点；通常被被圆圈/箭头标识，使用特别字体/颜色突出、位于第一页标题下方的优势区域，支持英文数字和特殊字符，不超过512个字符；示例: "Industry-leading 21.8% Efficiency"、"Multi-busbar half-cell technology"、 "Excellent low-light performance"
+- performanceWarranty: 保留原始描述文本；
+- stcMaximumPowerPmax: Under standard test conditions (STC), the maximum output power of the photovoltaic module
+- stcMaximumPowerPmaxUnit:the unit of stcMaximumPowerPmax
+- stcVoltageAtMaximumPowerVmpp:Under STC, the voltage at which the PV module reaches maximum power
+- stcVoltageAtMaximumPowerVmppUnit:the unit of stcVoltageAtMaximumPowerVmpp
+- stcOpenCircuitVoltageVoc:STC Short Circuit Current （Isc）
+- stcOpenCircuitVoltageVocUnit:the unit of stcOpenCircuitVoltageVoc
+- stcShortCircuitCurrentIsc:Under STC, the voltage of the PV module in the open circuit state
+- stcShortCircuitCurrentIscUnit:the unit of stcShortCircuitCurrentIsc
+- temperatureCoefficientOfPmax:Temperature coefficient of the maximum output power (Pmax) of the photovoltaic module, unit %/°C
+- temperatureCoefficientOfVoc:Temperature coefficient of the open-circuit voltage (Voc) of the photovoltaic module, unit %/°C
+- temperatureCoefficientOfIsc:Temperature coefficient of the short-circuit current (Isc) of the photovoltaic module, unit %/°C
+- firstYearPowerDegradation:Power degradation rate of the photovoltaic module in the first year
+- subsequentAnnualPowerDegradation:Annual power degradation rate of the photovoltaic module in subsequent years
+- height
+- heightUnit:the unit of height
+- width
+- widthUnit:the unit of width
+- depth
+- depthUnit:the unit of depth
+- weight
+- weightUnit:the unit of weight
+- palletWeight:Weight of the pallet
+- palletWeightUnit:the unit of palletWeight
+- palletDimensionLength:Length of the pallet
+- palletDimensionLengthUnit:the unit of palletDimensionLength
+- palletDimensionWidth: Width of the pallet
+- palletDimensionWidthUnit:the unit of palletDimensionWidth
+- palletDimensionHeight: Height of the pallet
+- palletDimensionHeightUnit:the unit of palletDimensionHeight
+- cell:整数电池片数量
+- cellTechnology:技术类型，如PERC/HJT
+- cellType:材料类型，如Monocrystalline
+- frameColor:标准化颜色，如Black/Silver
+- stcPanelEfficiency:Under STC, the conversion efficiency of photovoltaic modules
+- noctMaximumPowerPmax:The maximum output power of the PV module under the nominal operating cell temperature (NOCT)
+- noctMaximumPowerPmaxUnit:the unit of noctMaximumPowerPmax
+- noctVoltageAtMaximumPower:Under NOCT, the voltage at which the PV module reaches maximum power
+- noctVoltageAtMaximumPowerUnit:the unit of noctVoltageAtMaximumPower
+- noctVoltageAtMaximumPowerVmpp:Under NOCT, the current when the photovoltaic module reaches the maximum power
+- noctVoltageAtMaximumPowerVmppUnit:the unit of noctVoltageAtMaximumPowerVmpp
+- noctOpenCircuitVoltageVoc:Under NOCT, the voltage of the PV module in the open circuit state
+- noctOpenCircuitVoltageVocUnit:the unit of noctOpenCircuitVoltageVoc
+- noctShortCircuitCurrentIsc:Under NOCT, the current of the photovoltaic module in the short-circuit state
+- noctShortCircuitCurrentIscUnit:the unit of noctShortCircuitCurrentIsc
+- frameThickness:Thickness of the frame
+- frameThicknessUnit:the unit of frameThickness
+- qtyPerPallet:Quantity per pallet
+- connector:connector_type连接器类型，如MC4

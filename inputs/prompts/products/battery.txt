@@ -1,0 +1,28 @@
+- productName:精确提取型号编码（如TSM-415DE09），支持英文数字和特殊字符，不超过256个字符；
+- brandName:识别Logo/页眉品牌信息；
+- productWarranty:转换为数字年数（范围1-30年）；
+- usp:Unique Selling Point，通常指Datasheet第一页中被品牌以图示或特殊样式强调的卖点；通常被被圆圈/箭头标识，使用特别字体/颜色突出、位于第一页标题下方的优势区域，支持英文数字和特殊字符，不超过512个字符；示例: "Industry-leading 21.8% Efficiency"、"Multi-busbar half-cell technology"、 "Excellent low-light performance"
+- performanceWarranty: 保留原始描述文本；
+- nominalEnergy:标称能量
+- nominalEnergyUnit
+- depthOfDischarge:
+- depthOfDischargeUnit
+- roundTripEfficiency:放电深度
+- height
+- heightUnit
+- width
+- widthUnit
+- length
+- lengthUnit
+- batteryType
+- weight
+- weightUnit
+- ratedDcVoltage:Rated DC Voltage
+- ratedDcVoltageUnit
+- maxAcPower:max ac power
+- maxAcPowerUnit
+- ipRating:防护等级（如'IP55'）
+- batteryChemistry:电池化学类型（如'LiFePO4'）
+- maxOutputPower:最大输出功率
+- maxOutputPowerUnit
+- ieee20305CsipAus:IEEE 2030.5 CSIP-AUS标准下的最大输出功率，如：3500

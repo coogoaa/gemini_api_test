@@ -1,0 +1,2 @@
+https://s3-ap-southeast-2.amazonaws.com/greensketch/datasheets/batteries/Jinko_Solar_JKS-B51100-BI.pdf
+https://s3-ap-southeast-2.amazonaws.com/greensketch/datasheets/batteries/Hanwha_Q_CELLS_Q.HOME_CORE_A5_(1_x_Q.SAVE_B6.8S).pdf
