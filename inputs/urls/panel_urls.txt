@@ -1,0 +1,2 @@
+https://s3-ap-southeast-2.amazonaws.com/greensketch/datasheets/panels/Jinko_Solar_JKM420N-54HL4R-B.pdf
+https://s3-ap-southeast-2.amazonaws.com/greensketch/datasheets/panels/Seraphim_SRP-425-BMZ-HV.pdf
